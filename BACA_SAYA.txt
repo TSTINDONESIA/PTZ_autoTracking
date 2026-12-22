@@ -1,0 +1,7 @@
+TST AUTO DETECTOR
+1. Instal Python 3.11 dari python.org (centang "Add to PATH").
+2. Ekstrak ZIP, edit config.json (IP kamera, switcher: none / obs / atem).
+3. Klik dua kali JALANKAN.bat (pertama kali perlu internet, unduhan besar).
+4. Opsional: BUAT_EXE.bat setelah langkah 3. Jalankan exe sekali saat online.
+Terinspirasi Churchfront Video (github.com/Churchfront/churchfront-video, Apache 2.0); kode ditulis ulang.
+Deteksi memakai Ultralytics YOLO (lisensi AGPL-3.0).

@@ -1,0 +1,10 @@
+{
+  "switcher": "none",
+  "obs_host": "localhost", "obs_port": 4455, "obs_password": "",
+  "atem_ip": "192.168.1.240",
+  "speed": 1.5, "deadzone": 0.07,
+  "cameras": [
+    {"name": "Webcam", "source": 0, "obs_scene": "Cam 1", "atem_input": 1},
+    {"name": "PTZ", "source": "rtsp://192.168.1.100:554/1", "ptz_ip": "192.168.1.100", "ptz_protocol": "udp", "obs_scene": "Cam 2", "atem_input": 2}
+  ]
+}
